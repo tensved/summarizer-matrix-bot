@@ -690,6 +690,8 @@ github.com/syndtr/goleveldb v1.0.1-0.20220721030215-126854af5e6d/go.mod h1:RRCYJ
 github.com/tarm/serial v0.0.0-20180830185346-98f6abe2eb07/go.mod h1:kDXzergiv9cbyO7IOYJZWg1U88JhDg3PB6klq9Hg2pA=
 github.com/tensved/bobrix v0.0.16 h1:z+SKmQ6+MWi0UOu2I4hUj4TZBlddVxbJEtwSdWwDCgU=
 github.com/tensved/bobrix v0.0.16/go.mod h1:Coex9bwloSyK/iSTTHQAiMSzX+TxR5fsAeM3MUEiKLg=
+github.com/tensved/snet-matrix-framework v0.0.0-20251031170258-7b45e9764eff h1:gEMbX2tFjyvJqVXJg/P7hKeujElqGGJF6qIcReCwBPQ=
+github.com/tensved/snet-matrix-framework v0.0.0-20251031170258-7b45e9764eff/go.mod h1:kLr+AkQPST++xrvBicSZEHoijuG+6UyfCsDfRpTp6Nw=
 github.com/tidwall/gjson v1.14.2/go.mod h1:/wbyibRr2FHMks5tjHJ5F8dMZh3AcwJEMf5vlfC0lxk=
 github.com/tidwall/gjson v1.18.0 h1:FIDeeyB800efLX89e5a8Y0BNH+LOngJyGrIWxG2FKQY=
 github.com/tidwall/gjson v1.18.0/go.mod h1:/wbyibRr2FHMks5tjHJ5F8dMZh3AcwJEMf5vlfC0lxk=

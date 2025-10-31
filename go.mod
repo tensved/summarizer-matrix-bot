@@ -6,7 +6,11 @@ require (
 	github.com/caarlos0/env/v10 v10.0.0
 	github.com/ethereum/go-ethereum v1.16.2
 	github.com/joho/godotenv v1.5.1
-	github.com/tensved/snet-matrix-framework v0.0.0-20240101000000-000000000000
+	github.com/rs/zerolog v1.34.0
+	github.com/tensved/bobrix v0.0.16
+	github.com/tensved/snet-matrix-framework v0.0.0-20251031170258-7b45e9764eff
+	google.golang.org/grpc v1.74.2
+	google.golang.org/protobuf v1.36.7
 	maunium.net/go/mautrix v0.24.2
 )
 
@@ -159,14 +163,12 @@ require (
 	github.com/quic-go/webtransport-go v0.8.1-0.20241018022711-4ac2c9250e66 // indirect
 	github.com/rogpeppe/go-internal v1.13.1 // indirect
 	github.com/rs/cors v1.11.1 // indirect
-	github.com/rs/zerolog v1.34.0 // indirect
 	github.com/samber/lo v1.47.0 // indirect
 	github.com/shirou/gopsutil v3.21.4-0.20210419000835-c7a38de76ee5+incompatible // indirect
 	github.com/shopspring/decimal v1.4.0 // indirect
 	github.com/singnet/snet-ecosystem-contracts v1.0.1 // indirect
 	github.com/spaolacci/murmur3 v1.1.0 // indirect
 	github.com/supranational/blst v0.3.14 // indirect
-	github.com/tensved/bobrix v0.0.16 // indirect
 	github.com/tidwall/gjson v1.18.0 // indirect
 	github.com/tidwall/match v1.1.1 // indirect
 	github.com/tidwall/pretty v1.2.1 // indirect
@@ -205,11 +207,7 @@ require (
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da // indirect
 	gonum.org/v1/gonum v0.16.0 // indirect
 	google.golang.org/genproto v0.0.0-20230410155749-daa745c078e1 // indirect
-	google.golang.org/grpc v1.74.2 // indirect
-	google.golang.org/protobuf v1.36.7 // indirect
 	lukechampine.com/blake3 v1.4.1 // indirect
 )
-
-replace github.com/tensved/snet-matrix-framework => ../
 
 replace grpc-summarize-service/proto => ./internal/proto
