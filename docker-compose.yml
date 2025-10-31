@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  summarizer:
+    build: .
+    container_name: summarizer-bot
+    ports:
+      - "8087:8087"
+    volumes:
+      - ./.env:/root/.env:ro
+    restart: unless-stopped
+    networks:
+      - web
+
+networks:
+  server:
+    external: true
